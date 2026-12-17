@@ -1,0 +1,7 @@
+# Native academic template adaptation Skill
+
+Install this directory as a Skill and start with SKILL.md. Python 3.10+ and python-pptx 1.0.x are required for native editable PowerPoint output. PyMuPDF enables PDF inventory and grounded figure cropping. Real PDF/PNG previews require headless LibreOffice Impress and Poppler tools pdftoppm/pdftotext; a Fontconfig-equipped environment improves font diagnostics. Prefer tools already installed in the evaluator. If absent and installation is allowed, install python-pptx with pip and LibreOffice Impress / Poppler via the operating system package manager; do not substitute fabricated previews.
+
+Use actual case.json and actual input files. Use explicit paths for ambiguous roles. No inputs are modified. All paths to inputs stay within the supplied case directory. For a local run, create separate input, work, and empty output directories, put the real plan in the work directory, and follow the two commands in SKILL.md with local equivalents. Inspect result.json even when the process exits without a complete deck. Numeric quote checks locate strings; researchers still verify claim meaning, units, visual legibility, scientific scope and uncertainty. LibreOffice may render differently from Microsoft PowerPoint; do not assume identical fonts or slide breaks across environments. Unsupported native elements are not silently simulated. The case contract, not this directory's example keys or filenames, controls final delivery.
+
+No formal cases, answer keys, credentials or model transcripts are stored in this directory.
